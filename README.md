@@ -1,4 +1,4 @@
-# Local AI Assistant
+# AI Assistant
 
 A production-style Python project for a local Ollama-powered assistant focused on Windows Server and infrastructure troubleshooting.
 
